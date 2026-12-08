@@ -61,7 +61,8 @@ html { font-size: 112.5%; scroll-behavior: auto; }
 body { font-size: 1rem; }
 .wrap { width: min(100% - 32px, 790px); }
 .header-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
-.brand { display: inline-flex; align-items: center; min-height: 44px; white-space: normal; }
+.brand { display: inline-flex; flex-wrap: nowrap; align-items: center; min-height: 44px; white-space: nowrap; overflow-wrap: normal; word-break: normal; flex-shrink: 0; gap: 0; }
+.brand-dot { flex-shrink: 0; white-space: nowrap; }
 .site-header nav, .site-footer nav { min-width: 0; gap: 4px 16px; }
 .site-header nav a, .site-footer nav a, .anchors a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .site-header nav a:hover { text-decoration: underline; }
